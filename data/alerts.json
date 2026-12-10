@@ -145,5 +145,15 @@
     "reasons": [
       "Price is under your limit of €350 per person"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "price_pp": 316,
+    "outbound": "2027-06-19",
+    "return": "2027-06-26",
+    "airlines": "Norwegian",
+    "reasons": [
+      "Price is under your limit of €350 per person"
+    ]
   }
 ]
