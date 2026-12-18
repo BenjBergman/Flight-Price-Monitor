@@ -2,13 +2,133 @@
   "2027-06-18|2027-06-26": {
     "outbound": "2027-06-18",
     "return": "2027-06-26",
-    "checked_at": "2026-12-17T13:44+02:00",
+    "checked_at": "2026-12-18T13:24+02:00",
     "price_level": null,
     "typical_low_pp": null,
     "typical_high_pp": null,
-    "google_url": "",
-    "options": [],
-    "options_found": 0
+    "google_url": "https://www.google.com/travel/flights?hl=en&gl=fi&curr=EUR&tfs=CBwQAhogEgoyMDI3LTA2LTE4KAFqBwgBEgNIRUxyBwgBEgNBVEgaIBIKMjAyNy0wNi0yNigBagcIARIDQVRIcgcIARIDSEVMQAFAAUABQAFAAUABSAFwAZgBAQ&tfu=EgIIAQ",
+    "options": [
+      {
+        "airlines": "KLM",
+        "airline_list": [
+          "KLM"
+        ],
+        "stops": 1,
+        "via": "AMS",
+        "via_names": "Amsterdam Airport Schiphol",
+        "depart": "2027-06-18 18:25",
+        "arrive": "2027-06-19 01:20",
+        "duration_min": 415,
+        "max_layover_min": 75,
+        "min_layover_min": 75,
+        "overnight": false,
+        "flight_numbers": "KL 1254, KL 1957",
+        "price_total": 2230,
+        "price_pp": 372,
+        "departure_token": "WyJDalJJY25CWVJFWXpVWE55T1ZWQlJtZ3pSVUZDUnkwdExTMHRMVzk1WjJFeE1DMXVNVUZCUVVGQlIzTnNSMEYzUlVWTVVITkJFZzFMVERFeU5UUjhTMHd4T1RVM0dnc0kyTTBORUFJYUEwVlZVamdjY01QS0RnPT0iLFtbIkhFTCIsIjIwMjctMDYtMTgiLCJBTVMiLG51bGwsIktMIiwiMTI1NCJdLFsiQU1TIiwiMjAyNy0wNi0xOCIsIkFUSCIsbnVsbCwiS0wiLCIxOTU3Il1dXQ=="
+      },
+      {
+        "airlines": "Lufthansa City Airlines + Aegean",
+        "airline_list": [
+          "Lufthansa City Airlines",
+          "Aegean"
+        ],
+        "stops": 1,
+        "via": "MUC",
+        "via_names": "Munich International Airport",
+        "depart": "2027-06-18 06:00",
+        "arrive": "2027-06-18 14:35",
+        "duration_min": 515,
+        "max_layover_min": 210,
+        "min_layover_min": 210,
+        "overnight": false,
+        "flight_numbers": "VL 2467, A3 803",
+        "price_total": 2280,
+        "price_pp": 380,
+        "departure_token": "WyJDalJJY25CWVJFWXpVWE55T1ZWQlJtZ3pSVUZDUnkwdExTMHRMVzk1WjJFeE1DMXVNVUZCUVVGQlIzTnNSMEYzUlVWTVVITkJFZ3hXVERJME5qZDhRVE00TURNYUN3akE5QTBRQWhvRFJWVlNPQnh3ai9RTyIsW1siSEVMIiwiMjAyNy0wNi0xOCIsIk1VQyIsbnVsbCwiVkwiLCIyNDY3Il0sWyJNVUMiLCIyMDI3LTA2LTE4IiwiQVRIIixudWxsLCJBMyIsIjgwMyJdXV0="
+      },
+      {
+        "airlines": "Lufthansa City Airlines + Aegean",
+        "airline_list": [
+          "Lufthansa City Airlines",
+          "Aegean"
+        ],
+        "stops": 1,
+        "via": "MUC",
+        "via_names": "Munich International Airport",
+        "depart": "2027-06-18 12:45",
+        "arrive": "2027-06-18 22:10",
+        "duration_min": 565,
+        "max_layover_min": 260,
+        "min_layover_min": 260,
+        "overnight": false,
+        "flight_numbers": "VL 2461, A3 807",
+        "price_total": 2502,
+        "price_pp": 417,
+        "departure_token": "WyJDalJJY25CWVJFWXpVWE55T1ZWQlJtZ3pSVUZDUnkwdExTMHRMVzk1WjJFeE1DMXVNVUZCUVVGQlIzTnNSMEYzUlVWTVVITkJFZ3hXVERJME5qRjhRVE00TURjYUN3ajRvUThRQWhvRFJWVlNPQnh3L3EwUSIsW1siSEVMIiwiMjAyNy0wNi0xOCIsIk1VQyIsbnVsbCwiVkwiLCIyNDYxIl0sWyJNVUMiLCIyMDI3LTA2LTE4IiwiQVRIIixudWxsLCJBMyIsIjgwNyJdXV0="
+      },
+      {
+        "airlines": "Lufthansa City Airlines + Lufthansa",
+        "airline_list": [
+          "Lufthansa City Airlines",
+          "Lufthansa"
+        ],
+        "stops": 1,
+        "via": "MUC",
+        "via_names": "Munich International Airport",
+        "depart": "2027-06-18 06:00",
+        "arrive": "2027-06-18 11:55",
+        "duration_min": 355,
+        "max_layover_min": 50,
+        "min_layover_min": 50,
+        "overnight": false,
+        "flight_numbers": "VL 2467, LH 1750",
+        "price_total": 2520,
+        "price_pp": 420,
+        "departure_token": "WyJDalJJY25CWVJFWXpVWE55T1ZWQlJtZ3pSVUZDUnkwdExTMHRMVzk1WjJFeE1DMXVNVUZCUVVGQlIzTnNSMEYzUlVWTVVITkJFZzFXVERJME5qZDhURWd4TnpVd0dnc0lnTEFQRUFJYUEwVlZVamdjY0llOUVBPT0iLFtbIkhFTCIsIjIwMjctMDYtMTgiLCJNVUMiLG51bGwsIlZMIiwiMjQ2NyJdLFsiTVVDIiwiMjAyNy0wNi0xOCIsIkFUSCIsbnVsbCwiTEgiLCIxNzUwIl1dXQ=="
+      },
+      {
+        "airlines": "Lufthansa City Airlines + Lufthansa",
+        "airline_list": [
+          "Lufthansa City Airlines",
+          "Lufthansa"
+        ],
+        "stops": 1,
+        "via": "MUC",
+        "via_names": "Munich International Airport",
+        "depart": "2027-06-18 12:45",
+        "arrive": "2027-06-18 18:45",
+        "duration_min": 360,
+        "max_layover_min": 55,
+        "min_layover_min": 55,
+        "overnight": false,
+        "flight_numbers": "VL 2461, LH 1754",
+        "price_total": 2520,
+        "price_pp": 420,
+        "departure_token": "WyJDalJJY25CWVJFWXpVWE55T1ZWQlJtZ3pSVUZDUnkwdExTMHRMVzk1WjJFeE1DMXVNVUZCUVVGQlIzTnNSMEYzUlVWTVVITkJFZzFXVERJME5qRjhURWd4TnpVMEdnc0lnTEFQRUFJYUEwVlZVamdjY0llOUVBPT0iLFtbIkhFTCIsIjIwMjctMDYtMTgiLCJNVUMiLG51bGwsIlZMIiwiMjQ2MSJdLFsiTVVDIiwiMjAyNy0wNi0xOCIsIkFUSCIsbnVsbCwiTEgiLCIxNzU0Il1dXQ=="
+      },
+      {
+        "airlines": "Lufthansa City Airlines + Aegean",
+        "airline_list": [
+          "Lufthansa City Airlines",
+          "Aegean"
+        ],
+        "stops": 1,
+        "via": "FRA",
+        "via_names": "Frankfurt Airport",
+        "depart": "2027-06-18 06:55",
+        "arrive": "2027-06-18 14:55",
+        "duration_min": 480,
+        "max_layover_min": 160,
+        "min_layover_min": 160,
+        "overnight": false,
+        "flight_numbers": "VL 853, A3 831",
+        "price_total": 2543,
+        "price_pp": 424,
+        "departure_token": "WyJDalJJY25CWVJFWXpVWE55T1ZWQlJtZ3pSVUZDUnkwdExTMHRMVzk1WjJFeE1DMXVNVUZCUVVGQlIzTnNSMEYzUlVWTVVITkJFZ3RXVERnMU0zeEJNemd6TVJvTENMekNEeEFDR2dORlZWSTRISER0MEJBPSIsW1siSEVMIiwiMjAyNy0wNi0xOCIsIkZSQSIsbnVsbCwiVkwiLCI4NTMiXSxbIkZSQSIsIjIwMjctMDYtMTgiLCJBVEgiLG51bGwsIkEzIiwiODMxIl1dXQ=="
+      }
+    ],
+    "options_found": 8
   },
   "2027-06-17|2027-06-25": {
     "outbound": "2027-06-17",
@@ -527,23 +647,23 @@
     "options_found": 6
   },
   "_best": {
-    "airlines": "KLM",
+    "airlines": "Norwegian",
     "airline_list": [
-      "KLM"
+      "Norwegian"
     ],
-    "stops": 1,
-    "via": "AMS",
-    "via_names": "Amsterdam Airport Schiphol",
-    "depart": "2027-06-19 18:25",
-    "arrive": "2027-06-20 01:20",
-    "duration_min": 415,
-    "max_layover_min": 75,
-    "min_layover_min": 75,
+    "stops": 0,
+    "via": "",
+    "via_names": "",
+    "depart": "2027-06-19 14:05",
+    "arrive": "2027-06-19 17:45",
+    "duration_min": 220,
+    "max_layover_min": 0,
+    "min_layover_min": null,
     "overnight": false,
-    "flight_numbers": "KL 1254, KL 1957",
-    "price_total": 1840,
-    "price_pp": 307,
-    "departure_token": "WyJDalJJTVd0b1FuWkdkUzFJYkRoQlJqaEVZVUZDUnkwdExTMHRMUzB0TFhaMGVuQXhNa0ZCUVVGQlIzTnBkR3BOVG5NMmRtVkJFZzlMVERFeU5UUjhTMHd4T1RVM0l6SWFDd2lBblFzUUFob0RSVlZTT0J4d3pvRU0iLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJBTVMiLG51bGwsIktMIiwiMTI1NCJdLFsiQU1TIiwiMjAyNy0wNi0xOSIsIkFUSCIsbnVsbCwiS0wiLCIxOTU3Il1dXQ==",
+    "flight_numbers": "D8 2962",
+    "price_total": 1833,
+    "price_pp": 306,
+    "departure_token": "WyJDalJJY0dWTVFsRnFZakJvVVRCQlJXOWlVVkZDUnkwdExTMHRMUzB0TFMxMmRHNW1Oa0ZCUVVGQlIzTnNSMEp2U0ZoclpYbEJFZ1pFT0RJNU5qSWFDd2pzbHdzUUFob0RSVlZTT0J4d3ZQNEwiLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJBVEgiLG51bGwsIkQ4IiwiMjk2MiJdXV0=",
     "outbound": "2027-06-19",
     "return": "2027-06-26",
     "price_level": "low",
@@ -551,13 +671,13 @@
     "typical_high_pp": 400,
     "google_url": "https://www.google.com/travel/flights?hl=en&gl=fi&curr=EUR&tfs=CBwQAhogEgoyMDI3LTA2LTE5KAFqBwgBEgNIRUxyBwgBEgNBVEgaIBIKMjAyNy0wNi0yNigBagcIARIDQVRIcgcIARIDSEVMQAFAAUABQAFAAUABSAFwAZgBAQ&tfu=EgIIAQ",
     "return_leg": {
-      "airlines": "KLM",
-      "via": "AMS",
-      "depart": "2027-06-26 13:40",
-      "arrive": "2027-06-27 00:25",
-      "duration_min": 645,
-      "flight_numbers": "KL 1954, KL 1255",
-      "stops": 1
+      "airlines": "Norwegian",
+      "via": "",
+      "depart": "2027-06-26 18:25",
+      "arrive": "2027-06-26 22:00",
+      "duration_min": 215,
+      "flight_numbers": "D8 2963",
+      "stops": 0
     }
   },
   "2027-06-18|2027-06-27": {
@@ -783,13 +903,132 @@
   "2027-06-19|2027-06-26": {
     "outbound": "2027-06-19",
     "return": "2027-06-26",
-    "checked_at": "2026-12-17T13:44+02:00",
-    "price_level": null,
-    "typical_low_pp": null,
-    "typical_high_pp": null,
-    "google_url": "",
-    "options": [],
-    "options_found": 0
+    "checked_at": "2026-12-18T13:24+02:00",
+    "price_level": "low",
+    "typical_low_pp": 308,
+    "typical_high_pp": 400,
+    "google_url": "https://www.google.com/travel/flights?hl=en&gl=fi&curr=EUR&tfs=CBwQAhogEgoyMDI3LTA2LTE5KAFqBwgBEgNIRUxyBwgBEgNBVEgaIBIKMjAyNy0wNi0yNigBagcIARIDQVRIcgcIARIDSEVMQAFAAUABQAFAAUABSAFwAZgBAQ&tfu=EgIIAQ",
+    "options": [
+      {
+        "airlines": "Norwegian",
+        "airline_list": [
+          "Norwegian"
+        ],
+        "stops": 0,
+        "via": "",
+        "via_names": "",
+        "depart": "2027-06-19 14:05",
+        "arrive": "2027-06-19 17:45",
+        "duration_min": 220,
+        "max_layover_min": 0,
+        "min_layover_min": null,
+        "overnight": false,
+        "flight_numbers": "D8 2962",
+        "price_total": 1833,
+        "price_pp": 306,
+        "departure_token": "WyJDalJJY0dWTVFsRnFZakJvVVRCQlJXOWlVVkZDUnkwdExTMHRMUzB0TFMxMmRHNW1Oa0ZCUVVGQlIzTnNSMEp2U0ZoclpYbEJFZ1pFT0RJNU5qSWFDd2pzbHdzUUFob0RSVlZTT0J4d3ZQNEwiLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJBVEgiLG51bGwsIkQ4IiwiMjk2MiJdXV0="
+      },
+      {
+        "airlines": "KLM",
+        "airline_list": [
+          "KLM"
+        ],
+        "stops": 1,
+        "via": "AMS",
+        "via_names": "Amsterdam Airport Schiphol",
+        "depart": "2027-06-19 18:25",
+        "arrive": "2027-06-20 01:20",
+        "duration_min": 415,
+        "max_layover_min": 75,
+        "min_layover_min": 75,
+        "overnight": false,
+        "flight_numbers": "KL 1254, KL 1957",
+        "price_total": 2224,
+        "price_pp": 371,
+        "departure_token": "WyJDalJJY0dWTVFsRnFZakJvVVRCQlJXOWlVVkZDUnkwdExTMHRMUzB0TFMxMmRHNW1Oa0ZCUVVGQlIzTnNSMEp2U0ZoclpYbEJFZzFMVERFeU5UUjhTMHd4T1RVM0dnc0lnTWtORUFJYUEwVlZVamdjY01ERkRnPT0iLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJBTVMiLG51bGwsIktMIiwiMTI1NCJdLFsiQU1TIiwiMjAyNy0wNi0xOSIsIkFUSCIsbnVsbCwiS0wiLCIxOTU3Il1dXQ=="
+      },
+      {
+        "airlines": "Lufthansa City Airlines + Aegean",
+        "airline_list": [
+          "Lufthansa City Airlines",
+          "Aegean"
+        ],
+        "stops": 1,
+        "via": "MUC",
+        "via_names": "Munich International Airport",
+        "depart": "2027-06-19 06:00",
+        "arrive": "2027-06-19 14:35",
+        "duration_min": 515,
+        "max_layover_min": 210,
+        "min_layover_min": 210,
+        "overnight": false,
+        "flight_numbers": "VL 2467, A3 803",
+        "price_total": 2502,
+        "price_pp": 417,
+        "departure_token": "WyJDalJJY0dWTVFsRnFZakJvVVRCQlJXOWlVVkZDUnkwdExTMHRMUzB0TFMxMmRHNW1Oa0ZCUVVGQlIzTnNSMEp2U0ZoclpYbEJFZ3hXVERJME5qZDhRVE00TURNYUN3ajRvUThRQWhvRFJWVlNPQnh3L3EwUSIsW1siSEVMIiwiMjAyNy0wNi0xOSIsIk1VQyIsbnVsbCwiVkwiLCIyNDY3Il0sWyJNVUMiLCIyMDI3LTA2LTE5IiwiQVRIIixudWxsLCJBMyIsIjgwMyJdXV0="
+      },
+      {
+        "airlines": "Lufthansa City Airlines + Lufthansa",
+        "airline_list": [
+          "Lufthansa City Airlines",
+          "Lufthansa"
+        ],
+        "stops": 1,
+        "via": "MUC",
+        "via_names": "Munich International Airport",
+        "depart": "2027-06-19 06:00",
+        "arrive": "2027-06-19 11:55",
+        "duration_min": 355,
+        "max_layover_min": 50,
+        "min_layover_min": 50,
+        "overnight": false,
+        "flight_numbers": "VL 2467, LH 1750",
+        "price_total": 2520,
+        "price_pp": 420,
+        "departure_token": "WyJDalJJY0dWTVFsRnFZakJvVVRCQlJXOWlVVkZDUnkwdExTMHRMUzB0TFMxMmRHNW1Oa0ZCUVVGQlIzTnNSMEp2U0ZoclpYbEJFZzFXVERJME5qZDhURWd4TnpVd0dnc0lnTEFQRUFJYUEwVlZVamdjY0llOUVBPT0iLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJNVUMiLG51bGwsIlZMIiwiMjQ2NyJdLFsiTVVDIiwiMjAyNy0wNi0xOSIsIkFUSCIsbnVsbCwiTEgiLCIxNzUwIl1dXQ=="
+      },
+      {
+        "airlines": "Lufthansa City Airlines + Lufthansa",
+        "airline_list": [
+          "Lufthansa City Airlines",
+          "Lufthansa"
+        ],
+        "stops": 1,
+        "via": "FRA",
+        "via_names": "Frankfurt Airport",
+        "depart": "2027-06-19 06:55",
+        "arrive": "2027-06-19 17:05",
+        "duration_min": 610,
+        "max_layover_min": 285,
+        "min_layover_min": 285,
+        "overnight": false,
+        "flight_numbers": "VL 853, LH 1282",
+        "price_total": 2561,
+        "price_pp": 427,
+        "departure_token": "WyJDalJJY0dWTVFsRnFZakJvVVRCQlJXOWlVVkZDUnkwdExTMHRMUzB0TFMxMmRHNW1Oa0ZCUVVGQlIzTnNSMEp2U0ZoclpYbEJFZ3hXVERnMU0zeE1TREV5T0RJYUN3akUwQThRQWhvRFJWVlNPQnh3OXQ4USIsW1siSEVMIiwiMjAyNy0wNi0xOSIsIkZSQSIsbnVsbCwiVkwiLCI4NTMiXSxbIkZSQSIsIjIwMjctMDYtMTkiLCJBVEgiLG51bGwsIkxIIiwiMTI4MiJdXV0="
+      },
+      {
+        "airlines": "Lufthansa City Airlines + Aegean",
+        "airline_list": [
+          "Lufthansa City Airlines",
+          "Aegean"
+        ],
+        "stops": 1,
+        "via": "FRA",
+        "via_names": "Frankfurt Airport",
+        "depart": "2027-06-19 06:55",
+        "arrive": "2027-06-19 14:55",
+        "duration_min": 480,
+        "max_layover_min": 160,
+        "min_layover_min": 160,
+        "overnight": false,
+        "flight_numbers": "VL 853, A3 831",
+        "price_total": 2813,
+        "price_pp": 469,
+        "departure_token": "WyJDalJJY0dWTVFsRnFZakJvVVRCQlJXOWlVVkZDUnkwdExTMHRMUzB0TFMxMmRHNW1Oa0ZCUVVGQlIzTnNSMEp2U0ZoclpYbEJFZ3RXVERnMU0zeEJNemd6TVJvTENMU1ZFUkFDR2dORlZWSTRISEQwc2hJPSIsW1siSEVMIiwiMjAyNy0wNi0xOSIsIkZSQSIsbnVsbCwiVkwiLCI4NTMiXSxbIkZSQSIsIjIwMjctMDYtMTkiLCJBVEgiLG51bGwsIkEzIiwiODMxIl1dXQ=="
+      }
+    ],
+    "options_found": 9
   },
   "2027-06-19|2027-06-27": {
     "outbound": "2027-06-19",
