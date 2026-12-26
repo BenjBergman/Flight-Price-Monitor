@@ -2,7 +2,7 @@
   "2027-06-18|2027-06-26": {
     "outbound": "2027-06-18",
     "return": "2027-06-26",
-    "checked_at": "2026-12-25T14:19+02:00",
+    "checked_at": "2026-12-26T13:44+02:00",
     "price_level": null,
     "typical_low_pp": null,
     "typical_high_pp": null,
@@ -25,7 +25,7 @@
         "flight_numbers": "KL 1254, KL 1957",
         "price_total": 2140,
         "price_pp": 357,
-        "departure_token": "WyJDalJJVm1NNGJsTlhVV2R2TldkQlJVVkhabWRDUnkwdExTMHRMUzB0TFhaMGRtSXlOa0ZCUVVGQlIzTjFXREJSVDNkbWMxZEJFZzFMVERFeU5UUjhTMHd4T1RVM0dnc0lzSWNORUFJYUEwVlZVamdjY0lqK0RRPT0iLFtbIkhFTCIsIjIwMjctMDYtMTgiLCJBTVMiLG51bGwsIktMIiwiMTI1NCJdLFsiQU1TIiwiMjAyNy0wNi0xOCIsIkFUSCIsbnVsbCwiS0wiLCIxOTU3Il1dXQ=="
+        "departure_token": "WyJDalJJT1hsWU9YUktkMnd6WkRCQlMwd3lRWGRDUnkwdExTMHRMVzlyZEcweE1pMXVNa0ZCUVVGQlIzTjJjVXRqU1V4alRIVkJFZzFMVERFeU5UUjhTMHd4T1RVM0dnc0lzSWNORUFJYUEwVlZVamdjY0lqK0RRPT0iLFtbIkhFTCIsIjIwMjctMDYtMTgiLCJBTVMiLG51bGwsIktMIiwiMTI1NCJdLFsiQU1TIiwiMjAyNy0wNi0xOCIsIkFUSCIsbnVsbCwiS0wiLCIxOTU3Il1dXQ=="
       },
       {
         "airlines": "Lufthansa City Airlines + Aegean",
@@ -45,7 +45,7 @@
         "flight_numbers": "VL 2467, A3 803",
         "price_total": 2280,
         "price_pp": 380,
-        "departure_token": "WyJDalJJVm1NNGJsTlhVV2R2TldkQlJVVkhabWRDUnkwdExTMHRMUzB0TFhaMGRtSXlOa0ZCUVVGQlIzTjFXREJSVDNkbWMxZEJFZ3hXVERJME5qZDhRVE00TURNYUN3akE5QTBRQWhvRFJWVlNPQnh3OS9JTyIsW1siSEVMIiwiMjAyNy0wNi0xOCIsIk1VQyIsbnVsbCwiVkwiLCIyNDY3Il0sWyJNVUMiLCIyMDI3LTA2LTE4IiwiQVRIIixudWxsLCJBMyIsIjgwMyJdXV0="
+        "departure_token": "WyJDalJJT1hsWU9YUktkMnd6WkRCQlMwd3lRWGRDUnkwdExTMHRMVzlyZEcweE1pMXVNa0ZCUVVGQlIzTjJjVXRqU1V4alRIVkJFZ3hXVERJME5qZDhRVE00TURNYUN3akE5QTBRQWhvRFJWVlNPQnh3OS9JTyIsW1siSEVMIiwiMjAyNy0wNi0xOCIsIk1VQyIsbnVsbCwiVkwiLCIyNDY3Il0sWyJNVUMiLCIyMDI3LTA2LTE4IiwiQVRIIixudWxsLCJBMyIsIjgwMyJdXV0="
       },
       {
         "airlines": "Lufthansa City Airlines + Aegean",
@@ -65,7 +65,7 @@
         "flight_numbers": "VL 2461, A3 807",
         "price_total": 2502,
         "price_pp": 417,
-        "departure_token": "WyJDalJJVm1NNGJsTlhVV2R2TldkQlJVVkhabWRDUnkwdExTMHRMUzB0TFhaMGRtSXlOa0ZCUVVGQlIzTjFXREJSVDNkbWMxZEJFZ3hXVERJME5qRjhRVE00TURjYUN3ajRvUThRQWhvRFJWVlNPQnh3Mkt3USIsW1siSEVMIiwiMjAyNy0wNi0xOCIsIk1VQyIsbnVsbCwiVkwiLCIyNDYxIl0sWyJNVUMiLCIyMDI3LTA2LTE4IiwiQVRIIixudWxsLCJBMyIsIjgwNyJdXV0="
+        "departure_token": "WyJDalJJT1hsWU9YUktkMnd6WkRCQlMwd3lRWGRDUnkwdExTMHRMVzlyZEcweE1pMXVNa0ZCUVVGQlIzTjJjVXRqU1V4alRIVkJFZ3hXVERJME5qRjhRVE00TURjYUN3ajRvUThRQWhvRFJWVlNPQnh3Mkt3USIsW1siSEVMIiwiMjAyNy0wNi0xOCIsIk1VQyIsbnVsbCwiVkwiLCIyNDYxIl0sWyJNVUMiLCIyMDI3LTA2LTE4IiwiQVRIIixudWxsLCJBMyIsIjgwNyJdXV0="
       },
       {
         "airlines": "Lufthansa City Airlines + Lufthansa",
@@ -85,7 +85,7 @@
         "flight_numbers": "VL 2467, LH 1750",
         "price_total": 2520,
         "price_pp": 420,
-        "departure_token": "WyJDalJJVm1NNGJsTlhVV2R2TldkQlJVVkhabWRDUnkwdExTMHRMUzB0TFhaMGRtSXlOa0ZCUVVGQlIzTjFXREJSVDNkbWMxZEJFZzFXVERJME5qZDhURWd4TnpVd0dnc0lnTEFQRUFJYUEwVlZVamdjY09DN0VBPT0iLFtbIkhFTCIsIjIwMjctMDYtMTgiLCJNVUMiLG51bGwsIlZMIiwiMjQ2NyJdLFsiTVVDIiwiMjAyNy0wNi0xOCIsIkFUSCIsbnVsbCwiTEgiLCIxNzUwIl1dXQ=="
+        "departure_token": "WyJDalJJT1hsWU9YUktkMnd6WkRCQlMwd3lRWGRDUnkwdExTMHRMVzlyZEcweE1pMXVNa0ZCUVVGQlIzTjJjVXRqU1V4alRIVkJFZzFXVERJME5qZDhURWd4TnpVd0dnc0lnTEFQRUFJYUEwVlZVamdjY09DN0VBPT0iLFtbIkhFTCIsIjIwMjctMDYtMTgiLCJNVUMiLG51bGwsIlZMIiwiMjQ2NyJdLFsiTVVDIiwiMjAyNy0wNi0xOCIsIkFUSCIsbnVsbCwiTEgiLCIxNzUwIl1dXQ=="
       },
       {
         "airlines": "Lufthansa City Airlines + Lufthansa",
@@ -105,7 +105,7 @@
         "flight_numbers": "VL 2461, LH 1754",
         "price_total": 2520,
         "price_pp": 420,
-        "departure_token": "WyJDalJJVm1NNGJsTlhVV2R2TldkQlJVVkhabWRDUnkwdExTMHRMUzB0TFhaMGRtSXlOa0ZCUVVGQlIzTjFXREJSVDNkbWMxZEJFZzFXVERJME5qRjhURWd4TnpVMEdnc0lnTEFQRUFJYUEwVlZVamdjY09DN0VBPT0iLFtbIkhFTCIsIjIwMjctMDYtMTgiLCJNVUMiLG51bGwsIlZMIiwiMjQ2MSJdLFsiTVVDIiwiMjAyNy0wNi0xOCIsIkFUSCIsbnVsbCwiTEgiLCIxNzU0Il1dXQ=="
+        "departure_token": "WyJDalJJT1hsWU9YUktkMnd6WkRCQlMwd3lRWGRDUnkwdExTMHRMVzlyZEcweE1pMXVNa0ZCUVVGQlIzTjJjVXRqU1V4alRIVkJFZzFXVERJME5qRjhURWd4TnpVMEdnc0lnTEFQRUFJYUEwVlZVamdjY09DN0VBPT0iLFtbIkhFTCIsIjIwMjctMDYtMTgiLCJNVUMiLG51bGwsIlZMIiwiMjQ2MSJdLFsiTVVDIiwiMjAyNy0wNi0xOCIsIkFUSCIsbnVsbCwiTEgiLCIxNzU0Il1dXQ=="
       },
       {
         "airlines": "Lufthansa City Airlines + Aegean",
@@ -125,7 +125,7 @@
         "flight_numbers": "VL 853, A3 831",
         "price_total": 2543,
         "price_pp": 424,
-        "departure_token": "WyJDalJJVm1NNGJsTlhVV2R2TldkQlJVVkhabWRDUnkwdExTMHRMUzB0TFhaMGRtSXlOa0ZCUVVGQlIzTjFXREJSVDNkbWMxZEJFZ3RXVERnMU0zeEJNemd6TVJvTENMekNEeEFDR2dORlZWSTRISERFenhBPSIsW1siSEVMIiwiMjAyNy0wNi0xOCIsIkZSQSIsbnVsbCwiVkwiLCI4NTMiXSxbIkZSQSIsIjIwMjctMDYtMTgiLCJBVEgiLG51bGwsIkEzIiwiODMxIl1dXQ=="
+        "departure_token": "WyJDalJJT1hsWU9YUktkMnd6WkRCQlMwd3lRWGRDUnkwdExTMHRMVzlyZEcweE1pMXVNa0ZCUVVGQlIzTjJjVXRqU1V4alRIVkJFZ3RXVERnMU0zeEJNemd6TVJvTENMekNEeEFDR2dORlZWSTRISERFenhBPSIsW1siSEVMIiwiMjAyNy0wNi0xOCIsIkZSQSIsbnVsbCwiVkwiLCI4NTMiXSxbIkZSQSIsIjIwMjctMDYtMTgiLCJBVEgiLG51bGwsIkEzIiwiODMxIl1dXQ=="
       }
     ],
     "options_found": 8
@@ -663,7 +663,7 @@
     "flight_numbers": "D8 2962",
     "price_total": 1923,
     "price_pp": 320,
-    "departure_token": "WyJDalJJUzBSSk56aHdPVkpzZERoQlEwMVVjbEZDUnkwdExTMHRMUzB0TFhsc2RXY3hOVUZCUVVGQlIzTjFXREJ6VFZsbmR6WkJFZ1pFT0RJNU5qSWFDd2lVM2dzUUFob0RSVlZTT0J4dzZzZ00iLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJBVEgiLG51bGwsIkQ4IiwiMjk2MiJdXV0=",
+    "departure_token": "WyJDalJJWTNadWVrTnZha015YWpCQlIydDVSbEZDUnkwdExTMHRMUzB0Y0dwaVoyUXhNRUZCUVVGQlIzTjJjVXM0UzBVdGEwbEJFZ1pFT0RJNU5qSWFDd2lVM2dzUUFob0RSVlZTT0J4dzZzZ00iLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJBVEgiLG51bGwsIkQ4IiwiMjk2MiJdXV0=",
     "outbound": "2027-06-19",
     "return": "2027-06-26",
     "price_level": "typical",
@@ -903,7 +903,7 @@
   "2027-06-19|2027-06-26": {
     "outbound": "2027-06-19",
     "return": "2027-06-26",
-    "checked_at": "2026-12-25T14:19+02:00",
+    "checked_at": "2026-12-26T13:44+02:00",
     "price_level": "typical",
     "typical_low_pp": 308,
     "typical_high_pp": 400,
@@ -926,7 +926,7 @@
         "flight_numbers": "D8 2962",
         "price_total": 1923,
         "price_pp": 320,
-        "departure_token": "WyJDalJJUzBSSk56aHdPVkpzZERoQlEwMVVjbEZDUnkwdExTMHRMUzB0TFhsc2RXY3hOVUZCUVVGQlIzTjFXREJ6VFZsbmR6WkJFZ1pFT0RJNU5qSWFDd2lVM2dzUUFob0RSVlZTT0J4dzZzZ00iLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJBVEgiLG51bGwsIkQ4IiwiMjk2MiJdXV0="
+        "departure_token": "WyJDalJJWTNadWVrTnZha015YWpCQlIydDVSbEZDUnkwdExTMHRMUzB0Y0dwaVoyUXhNRUZCUVVGQlIzTjJjVXM0UzBVdGEwbEJFZ1pFT0RJNU5qSWFDd2lVM2dzUUFob0RSVlZTT0J4dzZzZ00iLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJBVEgiLG51bGwsIkQ4IiwiMjk2MiJdXV0="
       },
       {
         "airlines": "KLM",
@@ -945,7 +945,7 @@
         "flight_numbers": "KL 1254, KL 1957",
         "price_total": 2224,
         "price_pp": 371,
-        "departure_token": "WyJDalJJUzBSSk56aHdPVkpzZERoQlEwMVVjbEZDUnkwdExTMHRMUzB0TFhsc2RXY3hOVUZCUVVGQlIzTjFXREJ6VFZsbmR6WkJFZzlMVERFeU5UUjhTMHd4T1RVM0l6RWFDd2lBeVEwUUFob0RSVlZTT0J4d3JNUU8iLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJBTVMiLG51bGwsIktMIiwiMTI1NCJdLFsiQU1TIiwiMjAyNy0wNi0xOSIsIkFUSCIsbnVsbCwiS0wiLCIxOTU3Il1dXQ=="
+        "departure_token": "WyJDalJJWTNadWVrTnZha015YWpCQlIydDVSbEZDUnkwdExTMHRMUzB0Y0dwaVoyUXhNRUZCUVVGQlIzTjJjVXM0UzBVdGEwbEJFZzlMVERFeU5UUjhTMHd4T1RVM0l6RWFDd2lBeVEwUUFob0RSVlZTT0J4d3JNUU8iLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJBTVMiLG51bGwsIktMIiwiMTI1NCJdLFsiQU1TIiwiMjAyNy0wNi0xOSIsIkFUSCIsbnVsbCwiS0wiLCIxOTU3Il1dXQ=="
       },
       {
         "airlines": "Lufthansa City Airlines + Aegean",
@@ -965,7 +965,7 @@
         "flight_numbers": "VL 2467, A3 803",
         "price_total": 2502,
         "price_pp": 417,
-        "departure_token": "WyJDalJJUzBSSk56aHdPVkpzZERoQlEwMVVjbEZDUnkwdExTMHRMUzB0TFhsc2RXY3hOVUZCUVVGQlIzTjFXREJ6VFZsbmR6WkJFZzVXVERJME5qZDhRVE00TURNak1ob0xDUGloRHhBQ0dnTkZWVkk0SEhEWXJCQT0iLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJNVUMiLG51bGwsIlZMIiwiMjQ2NyJdLFsiTVVDIiwiMjAyNy0wNi0xOSIsIkFUSCIsbnVsbCwiQTMiLCI4MDMiXV1d"
+        "departure_token": "WyJDalJJWTNadWVrTnZha015YWpCQlIydDVSbEZDUnkwdExTMHRMUzB0Y0dwaVoyUXhNRUZCUVVGQlIzTjJjVXM0UzBVdGEwbEJFZzVXVERJME5qZDhRVE00TURNak1Sb0xDUGloRHhBQ0dnTkZWVkk0SEhEWXJCQT0iLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJNVUMiLG51bGwsIlZMIiwiMjQ2NyJdLFsiTVVDIiwiMjAyNy0wNi0xOSIsIkFUSCIsbnVsbCwiQTMiLCI4MDMiXV1d"
       },
       {
         "airlines": "Lufthansa City Airlines + Lufthansa",
@@ -985,27 +985,7 @@
         "flight_numbers": "VL 2467, LH 1750",
         "price_total": 2520,
         "price_pp": 420,
-        "departure_token": "WyJDalJJUzBSSk56aHdPVkpzZERoQlEwMVVjbEZDUnkwdExTMHRMUzB0TFhsc2RXY3hOVUZCUVVGQlIzTjFXREJ6VFZsbmR6WkJFZzlXVERJME5qZDhURWd4TnpVd0l6TWFDd2lBc0E4UUFob0RSVlZTT0J4dzRMc1EiLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJNVUMiLG51bGwsIlZMIiwiMjQ2NyJdLFsiTVVDIiwiMjAyNy0wNi0xOSIsIkFUSCIsbnVsbCwiTEgiLCIxNzUwIl1dXQ=="
-      },
-      {
-        "airlines": "Lufthansa City Airlines + Lufthansa",
-        "airline_list": [
-          "Lufthansa City Airlines",
-          "Lufthansa"
-        ],
-        "stops": 1,
-        "via": "FRA",
-        "via_names": "Frankfurt Airport",
-        "depart": "2027-06-19 06:55",
-        "arrive": "2027-06-19 17:05",
-        "duration_min": 610,
-        "max_layover_min": 285,
-        "min_layover_min": 285,
-        "overnight": false,
-        "flight_numbers": "VL 853, LH 1282",
-        "price_total": 2561,
-        "price_pp": 427,
-        "departure_token": "WyJDalJJUzBSSk56aHdPVkpzZERoQlEwMVVjbEZDUnkwdExTMHRMUzB0TFhsc2RXY3hOVUZCUVVGQlIzTjFXREJ6VFZsbmR6WkJFZzVXVERnMU0zeE1TREV5T0RJak1Sb0xDTVRRRHhBQ0dnTkZWVkk0SEhETDNoQT0iLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJGUkEiLG51bGwsIlZMIiwiODUzIl0sWyJGUkEiLCIyMDI3LTA2LTE5IiwiQVRIIixudWxsLCJMSCIsIjEyODIiXV1d"
+        "departure_token": "WyJDalJJWTNadWVrTnZha015YWpCQlIydDVSbEZDUnkwdExTMHRMUzB0Y0dwaVoyUXhNRUZCUVVGQlIzTjJjVXM0UzBVdGEwbEJFZzlXVERJME5qZDhURWd4TnpVd0l6SWFDd2lBc0E4UUFob0RSVlZTT0J4dzRMc1EiLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJNVUMiLG51bGwsIlZMIiwiMjQ2NyJdLFsiTVVDIiwiMjAyNy0wNi0xOSIsIkFUSCIsbnVsbCwiTEgiLCIxNzUwIl1dXQ=="
       },
       {
         "airlines": "Lufthansa City Airlines + Aegean",
@@ -1025,10 +1005,30 @@
         "flight_numbers": "VL 853, A3 831",
         "price_total": 2813,
         "price_pp": 469,
-        "departure_token": "WyJDalJJUzBSSk56aHdPVkpzZERoQlEwMVVjbEZDUnkwdExTMHRMUzB0TFhsc2RXY3hOVUZCUVVGQlIzTjFXREJ6VFZsbmR6WkJFZzFXVERnMU0zeEJNemd6TVNNeUdnc0l0SlVSRUFJYUEwVlZVamdjY0xteEVnPT0iLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJGUkEiLG51bGwsIlZMIiwiODUzIl0sWyJGUkEiLCIyMDI3LTA2LTE5IiwiQVRIIixudWxsLCJBMyIsIjgzMSJdXV0="
+        "departure_token": "WyJDalJJWTNadWVrTnZha015YWpCQlIydDVSbEZDUnkwdExTMHRMUzB0Y0dwaVoyUXhNRUZCUVVGQlIzTjJjVXM0UzBVdGEwbEJFZzFXVERnMU0zeEJNemd6TVNNeEdnc0l0SlVSRUFJYUEwVlZVamdjY0xteEVnPT0iLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJGUkEiLG51bGwsIlZMIiwiODUzIl0sWyJGUkEiLCIyMDI3LTA2LTE5IiwiQVRIIixudWxsLCJBMyIsIjgzMSJdXV0="
+      },
+      {
+        "airlines": "Lufthansa City Airlines + Lufthansa",
+        "airline_list": [
+          "Lufthansa City Airlines",
+          "Lufthansa"
+        ],
+        "stops": 1,
+        "via": "FRA",
+        "via_names": "Frankfurt Airport",
+        "depart": "2027-06-19 06:55",
+        "arrive": "2027-06-19 13:20",
+        "duration_min": 385,
+        "max_layover_min": 60,
+        "min_layover_min": 60,
+        "overnight": false,
+        "flight_numbers": "VL 853, LH 1280",
+        "price_total": 3101,
+        "price_pp": 517,
+        "departure_token": "WyJDalJJWTNadWVrTnZha015YWpCQlIydDVSbEZDUnkwdExTMHRMUzB0Y0dwaVoyUXhNRUZCUVVGQlIzTjJjVXM0UzBVdGEwbEJFZzVXVERnMU0zeE1TREV5T0RBak1ob0xDTFQyRWhBQ0dnTkZWVkk0SEhDMm9oUT0iLFtbIkhFTCIsIjIwMjctMDYtMTkiLCJGUkEiLG51bGwsIlZMIiwiODUzIl0sWyJGUkEiLCIyMDI3LTA2LTE5IiwiQVRIIixudWxsLCJMSCIsIjEyODAiXV1d"
       }
     ],
-    "options_found": 9
+    "options_found": 8
   },
   "2027-06-19|2027-06-27": {
     "outbound": "2027-06-19",
