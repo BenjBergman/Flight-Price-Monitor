@@ -166,5 +166,16 @@
       "Price is under your limit of €350 per person",
       "Google Flights rates this price as LOW for this route"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "price_pp": 296,
+    "outbound": "2027-06-19",
+    "return": "2027-06-26",
+    "airlines": "Norwegian",
+    "reasons": [
+      "Price is under your limit of €350 per person",
+      "Google Flights rates this price as LOW for this route"
+    ]
   }
 ]
